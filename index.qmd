@@ -1,0 +1,14 @@
+---# 欢迎来到我的个人主页
+## 基本信息
+- 学号：2025303120147
+- 姓名：郑永琪
+- 专业：资源利用与植物保护
+## 课程相关
+- 学习方向：数据驱动的可重复性研究
+- 掌握工具：Quarto、Git
+title: "my-quarto-website"
+---
+
+This is a Quarto website.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
